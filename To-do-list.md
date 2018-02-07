@@ -1,1 +1,2 @@
 - [ ] pop-up windows
+- [ ] change the overlay
