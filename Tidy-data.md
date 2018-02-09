@@ -1,1 +1,2 @@
 - [Adam Pearce presentation](http://1wheel.github.io/talks/d3-nest/#/13)
+- [d3 cross](https://github.com/d3/d3-array/blob/master/README.md#cross)
